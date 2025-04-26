@@ -1,0 +1,7 @@
+- 👋 Hi, I’m @Bheemesh413-pixel  
+- 👀 I’m interested in full stack Java development, distributed systems, and AI integrations  
+- 🌱 I’m currently learning Apache Kafka, AI-Java integration, MCP server integrations, Agent integration, and Cloud technologies  
+- 💞️ I’m looking to collaborate on scalable backend systems, AI-driven applications, and enterprise-level integrations  
+- 📫 How to reach me: bheemesh413@gmail.com or connect via GitHub  
+- 😄 Pronouns: He/Him  
+- ⚡ Fun fact: I enjoy blending cutting-edge tech with solid Java fundamentals to create powerful and elegant solutions  
